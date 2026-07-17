@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target/
+/build/
+
+# Cargo cache
+.cargo/
+
+# Cloudflare Wrangler specific files
+.wrangler/
+.devcontainer/
+
+# Node modules (if any get added)
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# OS specific files
+.DS_Store
+Thumbs.db
